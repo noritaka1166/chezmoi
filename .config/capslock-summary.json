@@ -20,7 +20,6 @@
     "CAPABILITY_EXEC",
     "CAPABILITY_MODIFY_SYSTEM_STATE",
     "CAPABILITY_OPERATING_SYSTEM",
-    "CAPABILITY_REFLECT",
     "CAPABILITY_RUNTIME",
     "CAPABILITY_SYSTEM_CALLS"
   ],
@@ -106,6 +105,9 @@
     "CAPABILITY_MODIFY_SYSTEM_STATE",
     "CAPABILITY_UNSAFE_POINTER"
   ],
+  "github.com/gopasspw/gitconfig": [
+    "CAPABILITY_MODIFY_SYSTEM_STATE"
+  ],
   "github.com/gopasspw/gopass/internal/audit": [
     "CAPABILITY_CGO",
     "CAPABILITY_EXEC",
@@ -119,6 +121,9 @@
   "github.com/gopasspw/gopass/internal/backend/storage/fossilfs": [
     "CAPABILITY_EXEC"
   ],
+  "github.com/gopasspw/gopass/internal/config": [
+    "CAPABILITY_MODIFY_SYSTEM_STATE"
+  ],
   "github.com/gopasspw/gopass/internal/notify": [
     "CAPABILITY_MODIFY_SYSTEM_STATE"
   ],
@@ -129,12 +134,16 @@
     "CAPABILITY_UNANALYZED"
   ],
   "github.com/gopasspw/gopass/pkg/gopass/api": [
+    "CAPABILITY_MODIFY_SYSTEM_STATE",
     "CAPABILITY_NETWORK",
     "CAPABILITY_REFLECT",
     "CAPABILITY_UNANALYZED"
   ],
   "github.com/gopasspw/gopass/pkg/hibp/api": [
     "CAPABILITY_NETWORK"
+  ],
+  "github.com/gopasspw/gopass/pkg/passkey": [
+    "CAPABILITY_MODIFY_SYSTEM_STATE"
   ],
   "github.com/klauspost/compress/internal/cpuinfo": [
     "CAPABILITY_ARBITRARY_EXECUTION"
@@ -150,7 +159,11 @@
   ],
   "github.com/twpayne/go-shell": [
     "CAPABILITY_CGO",
+    "CAPABILITY_MODIFY_SYSTEM_STATE",
     "CAPABILITY_UNSAFE_POINTER"
+  ],
+  "github.com/urfave/cli/v3": [
+    "CAPABILITY_REFLECT"
   ],
   "github.com/zalando/go-keyring": [
     "CAPABILITY_UNSAFE_POINTER"
@@ -159,6 +172,7 @@
     "CAPABILITY_SYSTEM_CALLS"
   ],
   "golang.org/x/crypto/ssh": [
+    "CAPABILITY_MODIFY_SYSTEM_STATE",
     "CAPABILITY_REFLECT"
   ],
   "golang.org/x/sys/unix": [
